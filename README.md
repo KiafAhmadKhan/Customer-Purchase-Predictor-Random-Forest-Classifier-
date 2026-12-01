@@ -47,8 +47,17 @@ cd Use-a-ramdom-forest-clasifier-wheather-a-person-is-likely-to-purchase-a--prod
 
 ## 🚀 Installation & Usage
 
-```bash
-git clone [https://github.com/KiafAhmadKhan/Use-a-ramdom-forest-clasifier-wheather-a-person-is-likely-to-purchase-a--product-or-not.git](https://github.com/KiafAhmadKhan/Use-a-ramdom-forest-clasifier-wheather-a-person-is-likely-to-purchase-a--product-or-not.git)
-cd Use-a-ramdom-forest-clasifier-wheather-a-person-is-likely-to-purchase-a--product-or-not
+Installation dependencies
 pip install pandas scikit-learn
+
+## Run the model
 python main.py
+(Replace main.py with your actual .py filename.)
+
+## Example Input
+enter your age: 35
+enter your gender M/F : m
+enter your salary: 65000
+
+👨‍💻 Author
+Kaif Ahmad Khan
